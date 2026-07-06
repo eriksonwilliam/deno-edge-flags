@@ -1,0 +1,6 @@
+cov
+cov.lcov
+.git
+.gitignore
+.github
+*.md

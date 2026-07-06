@@ -1,0 +1,6 @@
+cov/
+cov.lcov
+*.log
+.DS_Store
+.idea/
+.vscode/
